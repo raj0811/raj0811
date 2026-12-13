@@ -12,7 +12,7 @@
 
 <!-- Badges -->
 <p align="center">
-  <a href="https://www.meetraj.online/"><img src="https://img.shields.io/badge/Portfolio-rajtechportfolio.info-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.meetraj.online/"><img src="https://img.shields.io/badge/Portfolio-meetraj.online-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <img src="https://img.shields.io/badge/Location-Mandla%2C%20MP%2C%20India-2c5364?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
   <img src="https://komarev.com/ghpvc/?username=raj0811&style=for-the-badge&color=0f2027&label=Profile+Views" alt="Profile views" />
 </p>
@@ -106,11 +106,11 @@ const raj = {
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=raj0811&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=raj0811&theme=tokyonight" alt="Contribution graph" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=raj0811&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="Trophies" />
+  <img src="https://github-trophies.vercel.app/?username=raj0811&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="Trophies" />
 </p>
 
 ---
