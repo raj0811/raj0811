@@ -12,7 +12,7 @@
 
 <!-- Badges -->
 <p align="center">
-  <a href="https://www.rajtechportfolio.info/"><img src="https://img.shields.io/badge/Portfolio-rajtechportfolio.info-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.meetraj.online/"><img src="https://img.shields.io/badge/Portfolio-rajtechportfolio.info-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <img src="https://img.shields.io/badge/Location-Mandla%2C%20MP%2C%20India-2c5364?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
   <img src="https://komarev.com/ghpvc/?username=raj0811&style=for-the-badge&color=0f2027&label=Profile+Views" alt="Profile views" />
 </p>
@@ -118,7 +118,7 @@ const raj = {
 ## 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://www.rajtechportfolio.info/"><img src="https://img.shields.io/badge/Portfolio-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://www.meetraj.online/"><img src="https://img.shields.io/badge/Portfolio-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://github.com/raj0811"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <!-- Add your links: -->
   <!-- <a href="https://linkedin.com/in/YOUR_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> -->
